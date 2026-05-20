@@ -1,0 +1,120 @@
+:root {
+    --bg: #ffffff;
+    --text: #222222;
+    --accent: #ff6f00;
+    --accent-dark: #d35400;
+    --danger: #d32f2f;
+    --border: #e0e0e0;
+    --radius: 14px;
+}
+
+html, body {
+    min-height: 100%;
+    background: var(--bg) !important;
+    color: var(--text);
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.ui-page, .ui-content {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+#main-page .ui-content {
+    padding: 18px 14px !important;
+}
+
+.add-section {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.06);
+    margin-bottom: 20px;
+}
+
+#taskInput {
+    width: 100%;
+    border: 1px solid var(--border) !important;
+    border-radius: var(--radius) !important;
+    padding: 12px !important;
+    margin-bottom: 12px !important;
+    box-shadow: none !important;
+    font-size: 1rem !important;
+}
+
+#taskInput:focus {
+    border-color: var(--accent) !important;
+    outline: none !important;
+}
+
+.ui-grid-a .ui-btn {
+    width: 100% !important;
+    border-radius: var(--radius) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    padding: 10px 0 !important;
+    margin: 0 0 0 6px !important;
+    box-sizing: border-box !important;
+}
+
+.ui-grid-a .ui-block-a .ui-btn {
+    margin-left: 0 !important;
+}
+
+#addBtn {
+    background: var(--accent) !important;
+    border-color: var(--accent) !important;
+    color: #fff !important;
+}
+
+#resetBtn {
+    background: #111 !important;
+    border-color: #111 !important;
+    color: #fff !important;
+}
+
+#listsContainer {
+    display: grid;
+    gap: 18px;
+}
+
+#listsContainer h3 {
+    font-size: 0.95rem;
+    margin: 0 0 10px;
+    color: #555;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.ui-listview > li {
+    border-radius: var(--radius) !important;
+    margin-bottom: 10px !important;
+    border: 1px solid var(--border) !important;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05) !important;
+}
+
+.ui-listview li a {
+    background: #fff !important;
+    color: var(--text) !important;
+    padding: 16px !important;
+    font-size: 1rem !important;
+}
+
+.task-done a {
+    text-decoration: line-through !important;
+    color: #999 !important;
+    opacity: 0.85;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.hint {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 10px;
+}
